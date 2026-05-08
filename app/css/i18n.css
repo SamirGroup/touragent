@@ -1,0 +1,35 @@
+/* Language Switcher Styles */
+.lang-switcher {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 20px;
+  padding: 3px 8px;
+  margin-right: 8px;
+}
+.lang-btn {
+  color: #555;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 3px 7px;
+  border-radius: 12px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  border: none;
+  background: none;
+}
+.lang-btn:hover {
+  color: #4DA528;
+  background: rgba(77,165,40,0.1);
+}
+.lang-btn.active-lang {
+  color: #fff;
+  background: #4DA528;
+  font-weight: 700;
+}
+.lang-sep {
+  color: #ccc;
+  font-size: 11px;
+}
